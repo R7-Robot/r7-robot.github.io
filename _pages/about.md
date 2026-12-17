@@ -14,19 +14,21 @@ redirect_from:
 
 <p>I am a Postdoctoral Research Fellow at the University of Southern California, working with Professor <a href="https://ebiyik.github.io/">Erdem Bıyık</a> in the <a href="https://liralab.usc.edu/">LiRA Lab</a>. I received my Ph.D. from Purdue University, where I worked with Professor <a href="http://www.smart-laboratory.org/group/bcm.html">B.C. Min</a> in the SMART Lab.</p>
 
-<p>My research focuses on <strong>robot learning from humans to close the last mile of embodied AI</strong>. Robotic foundation models pretrained at scale bring broad capabilities, yet real-world deployment presents unfamiliar tasks, unforeseen situations, and users with their own expectations. Human feedback communicates what success means in each setting, including goals, preferences, and constraints that pretraining alone cannot fully specify. I build methods that let robots bridge this gap through the feedback people naturally provide: preferences, language, and implicit signals.</p>
+<p>My research focuses on <strong>robot learning from humans</strong>. While large-scale pretraining equips robot foundation models with broad capabilities, real-world deployment presents unfamiliar tasks, unforeseen situations, and users with their own expectations. Human feedback enables robots to acquire new skills and understand goals, preferences, and constraints that pretraining alone cannot fully specify.</p>
+
+<p>I develop methods that enable robots to accumulate and reuse knowledge from multimodal human feedback, including preferences, language, demonstrations, corrections, and implicit signals.</p>
 
 <details class="hx-details">
 <summary>My work mainly asks three questions</summary>
 
 <ul class="hx-questions">
-<li><strong>How can robots learn more from less human feedback?</strong> I use foundation models as synthetic teachers to amplify sparse human feedback into rich supervision, enabling robots to learn beyond the examples people explicitly evaluate.</li>
-<li><strong>How can robots capture what people actually want?</strong> Human feedback is coarse, noisy, and often comes from many people who disagree. I develop reward learning methods that attribute holistic judgments to the specific behaviors that matter and model diverse, even conflicting, preferences across a crowd, yielding rewards that faithfully reflect human intent.</li>
-<li><strong>How can robots generalize and adapt beyond what they were taught?</strong> I study how to distill human intent into reusable structure that transfers across tasks, users, and embodiments, and how robots can adapt to new people at deployment, whether by steering a pretrained policy or by inferring intent in context from multimodal feedback, without retraining.</li>
+<li><strong>How can robots learn more from less human feedback?</strong> I leverage foundation models and counterfactual reasoning to amplify sparse human feedback into richer supervision, enabling robots to learn beyond the examples people explicitly evaluate.</li>
+<li><strong>How can robots capture and generalize human intent?</strong> I develop reward learning methods that attribute trajectory-level judgments to specific behaviors, capture diverse and even conflicting preferences across heterogeneous crowds, and uncover reusable structure that transfers across tasks, users, and embodiments.</li>
+<li><strong>How can robots align their behavior with human intent?</strong> I study how learned models of human intent can guide reinforcement learning, policy fine-tuning, in-context adaptation, and agentic decision-making. My goal is to enable efficient and continual personalization while preserving existing capabilities, task performance, and safety.</li>
 </ul>
-
-<p>Together, these directions aim to make robots easier to teach, more faithful to human intent, and quicker to adapt to new tasks and the people they work with.</p>
 </details>
+
+<p>My long-term vision is to build robots that learn from all of us, understand each of us, and become easier to teach with every interaction.</p>
 
 </div>
 
