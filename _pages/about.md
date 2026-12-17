@@ -16,7 +16,7 @@ redirect_from:
 
 <p>My research focuses on <strong>robot learning from humans</strong>. While large-scale pretraining equips robot foundation models with broad capabilities, real-world deployment presents unfamiliar tasks, unforeseen situations, and users with their own expectations. Human feedback enables robots to acquire new skills and understand goals, preferences, and constraints that pretraining alone cannot fully specify.</p>
 
-<p>I develop methods that enable robots to accumulate and reuse knowledge from multimodal human feedback, including preferences, language, demonstrations, corrections, and implicit signals.</p>
+<p>I develop methods that enable robots to <strong>accumulate and reuse knowledge from multimodal human feedback</strong>, including preferences, language, demonstrations, corrections, and implicit signals.</p>
 
 <details class="hx-details">
 <summary>My work mainly asks three questions</summary>
